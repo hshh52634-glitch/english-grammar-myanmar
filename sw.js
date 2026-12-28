@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eng-grammar-v1';
+const CACHE_NAME = 'eng-grammar-v2';
 const ASSETS = [
   './', './index.html', './style.css', './manifest.json',
   './data1.js', './data2.js', './data3.js', './data4.js', './app.js'
