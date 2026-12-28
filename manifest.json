@@ -1,0 +1,26 @@
+{
+  "name": "English Grammar မြန်မာ",
+  "short_name": "Eng Grammar",
+  "description": "အခြေခံမှ ကျွမ်းကျင်သည်အထိ အင်္ဂလိပ်သဒ္ဒါ မြန်မာဘာသာဖြင့် သင်ယူရန်",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0d9488",
+  "lang": "my",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/0d9488/ffffff.png?text=ENG",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://placehold.co/512x512/0d9488/ffffff.png?text=ENG",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
