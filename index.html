@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>English Grammar မြန်မာ စာအုပ်</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d9488">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eng Grammar">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading">
+  <div class="loader-ring"></div>
+  <div class="load-title">English Grammar မြန်မာ</div>
+  <div class="load-sub">အခြေခံမှ ကျွမ်းကျင်သည်အထိ</div>
+  <div class="load-bar"><i></i></div>
+</div>
+<script>
+setTimeout(function(){
+  var l=document.getElementById('loading');
+  if(l){l.classList.add('hide');setTimeout(function(){l.style.display='none';},650);}
+},1000);
+</script>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">ENG</div>
+      <div class="brand-text"><b id="brandTitle">English Grammar</b><span>မြန်မာဘာသာဖြင့် သင်ယူရန်</span></div>
+    </div>
+    <nav class="nav">
+      <div class="nav-sep">အဓိက</div>
+      <a href="#/menu" data-route="menu"><span class="ico">🏠</span> ပင်မစာမျက်နှာ</a>
+      <a href="#/lessons" data-route="lessons"><span class="ico">📚</span> သင်ခန်းစာများ</a>
+      <div class="nav-sep">လေ့လာရန်</div>
+      <a href="#/test" data-route="test"><span class="ico">🎯</span> Grammar စမ်းသပ်ရန်</a>
+      <a href="#/examples" data-route="examples"><span class="ico">📝</span> ဥပမာ Grammar များ</a>
+      <a href="#/usage" data-route="usage"><span class="ico">🛠</span> အသုံးချပုံများ</a>
+      <div class="nav-sep">အခြား</div>
+      <a href="#/websites" data-route="websites"><span class="ico">🌐</span> Database Websites</a>
+      <a href="#/contact" data-route="contact"><span class="ico">✉️</span> ဆက်သွယ်ရန်</a>
+      <a href="#/about" data-route="about"><span class="ico">ℹ️</span> အကြောင်း</a>
+      <a href="#/admin" data-route="admin"><span class="ico">⚙️</span> စီမံခန့်ခွဲ</a>
+    </nav>
+    <div class="sidebar-foot">📘 English Grammar မြန်မာ<br><span style="opacity:.7">အခြေခံမှ Master အထိ</span></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <div class="topbar-title" id="topbarTitle">ပင်မစာမျက်နှာ</div>
+      <button class="icon-btn" id="installBtn" onclick="installApp()" style="display:none;width:auto;padding:0 12px;font-size:12.5px;font-weight:600">⬇ Install</button>
+      <button class="icon-btn" id="themeBtn">🌙</button>
+    </header>
+    <div class="page" id="page"></div>
+  </div>
+</div>
+<script src="data1.js"></script>
+<script src="data2.js"></script>
+<script src="data3.js"></script>
+<script src="data4.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
