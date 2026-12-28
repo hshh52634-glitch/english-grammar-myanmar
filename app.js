@@ -1,7 +1,7 @@
 const LS={theme:'engmm.theme',read:'engmm.read',visits:'engmm.visits',settings:'engmm.settings',admin:'engmm.admin',quizBest:'engmm.quizBest'};
 const state={theme:localStorage.getItem(LS.theme)||'light',read:JSON.parse(localStorage.getItem(LS.read)||'[]'),visits:+(localStorage.getItem(LS.visits)||0),settings:JSON.parse(localStorage.getItem(LS.settings)||'{}'),admin:sessionStorage.getItem(LS.admin)==='1',quizBest:+(localStorage.getItem(LS.quizBest)||0)};
 state.visits++;localStorage.setItem(LS.visits,state.visits);
-if(!state.settings.password)state.settings.password='eng12345';
+if(!state.settings.password)state.settings.password='bonbon';
 const save=()=>{localStorage.setItem(LS.theme,state.theme);localStorage.setItem(LS.read,JSON.stringify(state.read));localStorage.setItem(LS.settings,JSON.stringify(state.settings));};
 const applyTheme=()=>{document.documentElement.setAttribute('data-theme',state.theme);const b=document.getElementById('themeBtn');if(b)b.textContent=state.theme==='dark'?'☀️':'🌙';};
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
